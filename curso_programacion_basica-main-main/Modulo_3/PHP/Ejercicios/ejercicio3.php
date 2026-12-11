@@ -3,7 +3,7 @@ $numeroSecreto = 7;
 $intento = 1;
 $contadorIntentos = 0;
 
-echo "Buscando el número secreto...\n";
+echo "Buscando el número secreto..\n";
 
 while ($intento !== $numeroSecreto) {
     $contadorIntentos++;
